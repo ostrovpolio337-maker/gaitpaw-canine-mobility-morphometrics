@@ -1,0 +1,25 @@
+breed,cohort,thick_coat,weight_min_lb,weight_max_lb,chest_min_in,chest_max_in,waist_min_in,waist_max_in,typical_split_pairing,guide_url
+Dachshund,low_long,false,10,28,15,24,12,20,S Front + XS Rear (or XS+XS),https://gaitpaw.com/lift-harness/dachshund/
+French Bulldog,low_barrel,false,20,34,22,29,15,21,M Front + S Rear,https://gaitpaw.com/lift-harness/french-bulldog/
+Pembroke / Cardigan Corgi,low_long,true,24,36,22,29,16,23,M Front + S Rear,https://gaitpaw.com/lift-harness/corgi/
+Labrador Retriever,large,false,60,95,29,38,21,29,L Front + M Rear (or L+L),https://gaitpaw.com/lift-harness/labrador/
+Golden Retriever,large,true,58,85,28,37,20,28,L Front + M Rear (or L+L),https://gaitpaw.com/lift-harness/golden-retriever/
+German Shepherd,large,true,65,98,30,39,20,28,L Front + M Rear (or XL+L),https://gaitpaw.com/lift-harness/german-shepherd/
+Boxer,deep_chest,false,55,78,29,35,19,25,L Front + M Rear,https://gaitpaw.com/lift-harness/boxer/
+Rottweiler,giant,false,85,135,34,44,25,34,XL Front + L Rear (or XL+XL),https://gaitpaw.com/lift-harness/rottweiler/
+Basset Hound,low_long,false,45,65,26,33,19,26,M/L Front + M Rear,https://gaitpaw.com/lift-harness/basset-hound/
+Beagle,medium,false,20,34,20,26,15,21,S/M Front + S Rear,https://gaitpaw.com/lift-harness/beagle/
+Australian Shepherd,medium,true,40,65,25,33,18,25,M/L Front + M Rear,https://gaitpaw.com/lift-harness/australian-shepherd/
+Goldendoodle,large,true,45,80,26,36,19,27,L Front + M Rear (or M+M),https://gaitpaw.com/lift-harness/goldendoodle/
+Pit Bull / Staffy,deep_chest,false,40,75,26,35,18,25,M/L Front + S/M Rear,https://gaitpaw.com/lift-harness/pit-bull-staffy/
+Greyhound (Retired),deep_chest,false,58,78,29,34,18,23,L Front + S/M Rear,https://gaitpaw.com/lift-harness/greyhound/
+Bernese Mountain Dog,giant,true,80,125,34,44,25,34,XL Front + L/XL Rear,https://gaitpaw.com/lift-harness/bernese-mountain-dog/
+Great Dane (<=135 lb),giant,false,105,135,36,46,26,35,XL Front + L/XL Rear,https://gaitpaw.com/lift-harness/great-dane/
+English Bulldog,low_barrel,false,45,60,26,34,17,24,L/M Front + S/M Rear,https://gaitpaw.com/lift-harness/english-bulldog/
+Doberman Pinscher,deep_chest,false,65,95,30,38,20,27,L Front + M Rear,https://gaitpaw.com/lift-harness/doberman/
+Border Collie,medium,true,32,52,23,30,17,23,M Front + S/M Rear,https://gaitpaw.com/lift-harness/border-collie/
+Siberian Husky,medium,true,42,65,25,34,18,26,M/L Front + M Rear,https://gaitpaw.com/lift-harness/siberian-husky/
+Pug,low_barrel,false,14,24,17,24,13,19,S Front + XS Rear,https://gaitpaw.com/lift-harness/pug/
+Cavalier King Charles Spaniel,small,true,13,22,16,23,12,18,S/XS Front + XS Rear,https://gaitpaw.com/lift-harness/cavalier-king-charles-spaniel/
+Shih Tzu,small,true,10,18,15,21,12,16.5,XS Front + XS Rear,https://gaitpaw.com/lift-harness/shih-tzu/
+Newfoundland (<=135 lb),giant,true,100,135,36,46,28,36.5,XL Front + XL Rear,https://gaitpaw.com/lift-harness/newfoundland/
